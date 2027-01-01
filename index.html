@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Purging Plastic | 'Eavy Metal-standard commission painting, Inverness</title>
-<meta name="description" content="Commission miniature painting to 'Eavy Metal box-art standard. Silver, Gold and Platinum tiers, armies and characters. Based in Inverness, Scotland. Commissions open January 2027.">
+<meta name="description" content="Commission miniature painting to 'Eavy Metal box-art standard. Silver, Gold and Platinum tiers, armies and characters. Based in Inverness, Scotland. Commissions open April 2027.">
 <link rel="icon" href="favicon.ico" sizes="48x48">
 <link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png">
 <link rel="icon" type="image/png" sizes="16x16" href="favicon-16x16.png">
@@ -15,7 +15,7 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Purging Plastic">
 <meta property="og:title" content="Purging Plastic | Miniature painting, Inverness">
-<meta property="og:description" content="'Eavy Metal-standard commission painting. Commissions open January 2027. Join the waitlist.">
+<meta property="og:description" content="'Eavy Metal-standard commission painting. Commissions open April 2027. Join the waitlist.">
 <meta property="og:image" content="https://purgingplastic.co.uk/social-share-image.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -145,7 +145,7 @@
   <section class="hero">
     <div class="wrap hero-grid">
       <div>
-        <span class="status">Commissions open January 2027</span>
+        <span class="status">Commissions open April 2027</span>
         <h1>'Eavy Metal-standard commission painting</h1>
         <p class="lead">Characters and full armies, painted to box-art standard in Inverness, Scotland. Every project is quoted individually, so you get one flat price and no surprises.</p>
         <div class="btns">
@@ -211,8 +211,8 @@
     <div class="wrap two">
       <div>
         <span class="eyebrow">How quoting works</span>
-        <h2>Real timings, not guesses</h2>
-        <p>I time my own painting sessions stage by stage, so quotes come from data rather than a rough guess. Each quote covers the painting, a buffer, and the time for progress updates, messages and careful packing.</p>
+        <h2>Priced on the hours</h2>
+        <p>I work out the hours your project needs, and I time my own painting sessions to keep those estimates honest. Each quote covers the painting, a buffer, and the time for progress updates, messages and careful packing.</p>
         <p style="margin-top:1rem">You get one flat price before anything starts.</p>
       </div>
       <div>
@@ -221,7 +221,7 @@
         <ol class="steps">
           <li><strong>Enquire.</strong> Tell me what you want painted and which tier.</li>
           <li><strong>Quote.</strong> You get a flat price for the whole project.</li>
-          <li><strong>Book a slot.</strong> Commissions open January 2027; the waitlist hears first.</li>
+          <li><strong>Book a slot.</strong> Commissions open April 2027; the waitlist hears first.</li>
           <li><strong>Progress updates.</strong> Photos as your models move through each stage.</li>
           <li><strong>Delivery.</strong> Carefully packed and sent back to you.</li>
         </ol>
@@ -234,15 +234,15 @@
       <span class="eyebrow">Questions</span>
       <h2>FAQ</h2>
       <details><summary>Do you paint full armies?</summary><p>Yes, at box-art standard. Silver tier is designed for armies: the armour and main surfaces get the full Gold treatment, with lighter work on small details.</p></details>
-      <details><summary>Why is there no price list?</summary><p>The colour scheme, the models and the tier all change the hours. Each project is quoted individually from real timing data, so the price is fair for the actual job.</p></details>
-      <details><summary>When can I book?</summary><p>Slots open in January 2027. Join the waitlist and you'll hear first, with no obligation and no deposit to join.</p></details>
+      <details><summary>Why is there no price list?</summary><p>The colour scheme, the models and the tier all change the hours. Each project is quoted individually on the hours it needs, so the price is fair for the actual job.</p></details>
+      <details><summary>When can I book?</summary><p>Slots open in April 2027. Join the waitlist and you'll hear first, with no obligation and no deposit to join.</p></details>
       <details><summary>Where are you based?</summary><p>Inverness, in the Scottish Highlands.</p></details>
     </div>
   </section>
 
   <section id="waitlist">
     <div class="wrap">
-      <span class="eyebrow">January 2027 slots</span>
+      <span class="eyebrow">April 2027 slots</span>
       <h2>Join the waitlist</h2>
       <p>Hear first when commission slots open. No obligation, no deposit.</p>
       <form id="waitlist-form" novalidate>
@@ -324,7 +324,7 @@
       const data = await res.json().catch(() => ({}));
       if (res.ok && data.success !== false) {
         form.reset();
-        msg.className = 'ok'; msg.textContent = "You're on the list. I'll be in touch when January slots open.";
+        msg.className = 'ok'; msg.textContent = "You're on the list. I'll be in touch when April slots open.";
       } else { throw new Error(data.message || 'Send failed'); }
     } catch (err) {
       msg.className = 'err'; msg.textContent = "That didn't send. Please try again, or message me on Instagram.";
